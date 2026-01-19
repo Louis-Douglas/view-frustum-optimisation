@@ -1,0 +1,9 @@
+build/
+*.csv
+data/
+
+# IDE settings don't need to be stored, we're cmake
+.idea/
+cmake-build-*/
+.vs/
+/example/
